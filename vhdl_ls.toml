@@ -1,0 +1,7 @@
+standard = "1993" # Options: "1993", "2008", "2019"
+
+[libraries]
+work.files = [
+  ".vhd",
+  "src/**/.vhd",
+]

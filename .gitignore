@@ -1,0 +1,13 @@
+# Generated Quartus and ModelSim state; keep source .qsf/.qpf, .do, .mif/.hex and reports.
+db/
+incremental_db/
+output_files/
+simulation/modelsim/work/
+work/
+*.wlf
+transcript
+*.rpt.bak
+*.qws
+
+# Local-only reference documents kept off the published tree.
+Local/
